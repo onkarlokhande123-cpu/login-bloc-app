@@ -81,7 +81,6 @@ flutter run
 |---|---|---|---|
 | ![Empty](docs/screenshots/empty.png) | ![Loading](docs/screenshots/loading.png) | ![Error](docs/screenshots/error.png) | ![Success](docs/screenshots/success.png) |
 
-_Add your screenshots to `docs/screenshots/` and update the paths above._
 
 ## What I learned
 
@@ -103,4 +102,5 @@ _Add your screenshots to `docs/screenshots/` and update the paths above._
 
 ## License
 
-This project is available under the MIT License.
+This project was created as part of a Flutter BLoC State Management assignment.
+
