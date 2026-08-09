@@ -3,7 +3,6 @@
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white)
 ![State Management](https://img.shields.io/badge/State%20Management-BLoC-4A47B1)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 A login screen built to demonstrate how BLoC manages **form submission, async
 loading, success, and error states** — without a single `setState` call. The
@@ -69,8 +68,8 @@ lib/
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/onkarlokhande123-cpu/flutter-bloc-counter.git
+cd login-bloc-app
 flutter pub get
 flutter run
 ```
